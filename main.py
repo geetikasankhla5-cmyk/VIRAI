@@ -1,4 +1,5 @@
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import FileResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 import requests
@@ -104,3 +105,6 @@ def admet_analysis(data: ADMETInput):
             "toxicity_risk": round(min(100, toxicity_risk), 1),
         }
     }
+@app.get("/")
+def home():
+    return FileResponse("../frontend/index.html")
