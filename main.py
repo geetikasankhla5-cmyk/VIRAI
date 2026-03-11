@@ -107,4 +107,4 @@ def admet_analysis(data: ADMETInput):
     }
 @app.get("/")
 def home():
-    return FileResponse("../frontend/index.html")
+    return FileResponse("index.html")
