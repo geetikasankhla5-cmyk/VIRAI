@@ -3,7 +3,7 @@
    Frontend Logic & API Integration
 ═══════════════════════════════════════════════ */
 
-const API = 'http://localhost:8000';
+const API = 'https://virai.onrender.com';
 
 // ── STATE ──────────────────────────────────────
 const state = {
